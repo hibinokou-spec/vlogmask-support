@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VlogMask — サポート / Support</title>
+<meta name="description" content="VlogMask は、撮影者以外の通行人の顔をリアルタイムでモザイク処理しながら録画できる iOS カメラアプリです。VlogMask is an iOS camera app that mosaics bystanders' faces in real time while you record.">
+<style>
+  :root{
+    --bg:#0d0f12; --card:#161a20; --line:#262c35;
+    --fg:#e8ecf1; --muted:#9aa4b2; --accent:#5ec8c8; --accent2:#f0a23a;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",Roboto,sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 20px 80px}
+  header{padding:56px 0 28px; text-align:center}
+  .logo{
+    display:inline-flex; align-items:center; gap:12px;
+    font-size:30px; font-weight:700; letter-spacing:.5px;
+  }
+  .logo .dot{
+    width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(135deg,var(--accent),#3a8fa0);
+    display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);
+    overflow:hidden;
+  }
+  .logo .dot i{background:rgba(255,255,255,.18)}
+  .logo .dot i:nth-child(2),.logo .dot i:nth-child(4),.logo .dot i:nth-child(6),.logo .dot i:nth-child(8){background:rgba(255,255,255,.42)}
+  .logo .dot i:nth-child(5){background:rgba(255,255,255,.7)}
+  .tagline{color:var(--muted); margin-top:12px; font-size:15px}
+  .lang{margin-top:22px; display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden}
+  .lang button{
+    background:transparent; color:var(--muted); border:0; padding:7px 18px;
+    font-size:14px; cursor:pointer; font-weight:600;
+  }
+  .lang button.active{background:var(--accent); color:#06222a}
+  h2{font-size:21px; margin:40px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line)}
+  h3{font-size:16px; margin:22px 0 6px; color:var(--accent)}
+  p{margin:10px 0; color:#d3d9e0}
+  ul{margin:10px 0; padding-left:22px} li{margin:6px 0; color:#d3d9e0}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin:16px 0}
+  .grid{display:grid; gap:14px; grid-template-columns:1fr 1fr}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .pill{display:inline-block; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; margin-right:6px}
+  .pill.free{background:#22303a; color:#9fd6dd}
+  .pill.pro{background:#3a2c12; color:var(--accent2)}
+  a{color:var(--accent)}
+  .mail{font-weight:700; font-size:18px}
+  table{width:100%; border-collapse:collapse; margin:12px 0; font-size:15px}
+  th,td{padding:10px 12px; border-bottom:1px solid var(--line); text-align:left}
+  th{color:var(--muted); font-weight:600}
+  td.c{text-align:center}
+  footer{margin-top:48px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; text-align:center}
+  footer a{color:var(--muted)}
+  .lang-block[hidden]{display:none}
+  .steps{counter-reset:s; list-style:none; padding-left:0}
+  .steps li{position:relative; padding-left:40px; margin:14px 0}
+  .steps li::before{
+    counter-increment:s; content:counter(s);
+    position:absolute; left:0; top:0; width:26px; height:26px; border-radius:50%;
+    background:var(--accent); color:#06222a; font-weight:700; font-size:14px;
+    display:grid; place-items:center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><span class="dot"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>VlogMask</div>
+    <div class="tagline">通行人の顔をリアルタイムでモザイク &nbsp;·&nbsp; Mosaic bystanders' faces in real time</div>
+    <div class="lang" role="tablist">
+      <button id="btn-ja" class="active" onclick="setLang('ja')">日本語</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <!-- ============ JAPANESE ============ -->
+  <div class="lang-block" id="ja">
+    <h2>VlogMask とは</h2>
+    <p>VlogMask は、Vlog 撮影中に<strong>撮影者（保護対象）以外の通行人や第三者の顔をリアルタイムでピクセルモザイク処理</strong>しながら録画できる iOS カメラアプリです。撮影開始時に画面をタップして保護対象の顔を選ぶと、それ以外の顔は自動でモザイク処理されます。</p>
+    <p><strong>映像はすべて端末内で処理され、外部サーバーへ送信されることはありません。</strong></p>
+
+    <h2>主な機能</h2>
+    <div class="grid">
+      <div class="card"><h3>リアルタイムモザイク</h3>保護対象以外の顔を自動でピクセル化。録画される映像にもモザイクが焼き込まれます。</div>
+      <div class="card"><h3>保護対象をタップで選択</h3>守りたい顔をタップするだけ。動いても追従して再同定します。</div>
+      <div class="card"><h3>前面 / 背面カメラ</h3>セルフィーもカメラマン撮りも対応。ワンタップで切替。</div>
+      <div class="card"><h3>1080p / 4K 録画</h3>設定画面で解像度を選択。マイク（内蔵・Bluetooth）も選べます。</div>
+    </div>
+
+    <h2>使い方</h2>
+    <ol class="steps">
+      <li>アプリを起動し、カメラとマイクへのアクセスを許可します。</li>
+      <li>守りたい顔（自分など）を画面でタップします。緑の枠が付きます。</li>
+      <li>録画ボタンを押すと録画開始。保護対象以外の顔は自動でモザイクされます。</li>
+      <li>もう一度ボタンを押して停止。動画は写真ライブラリに保存されます。</li>
+    </ol>
+    <p>収録中でも、モザイクされている人をタップすれば追加で保護対象にできます（保護の解除は収録停止後）。</p>
+
+    <h2>Free / Pro</h2>
+    <table>
+      <tr><th>機能</th><th class="c"><span class="pill free">Free</span></th><th class="c"><span class="pill pro">Pro</span></th></tr>
+      <tr><td>保護対象の人数</td><td class="c">1人</td><td class="c">複数人</td></tr>
+      <tr><td>最大録画時間</td><td class="c">5分</td><td class="c">無制限</td></tr>
+      <tr><td>リアルタイムモザイク</td><td class="c">○</td><td class="c">○</td></tr>
+      <tr><td>前面 / 背面カメラ切替</td><td class="c">○</td><td class="c">○</td></tr>
+    </table>
+    <p>Pro（買い切り ¥1,000）は設定画面または Pro バッジから購入できます。機種変更時は「購入を復元」で引き継げます。</p>
+
+    <h2>よくある質問</h2>
+    <h3>モザイクが一瞬遅れたり、外れたりすることがあります。</h3>
+    <p>顔の向き・距離・明るさによって検出精度は変動します。プライバシー保護を優先し「迷ったらモザイク」の設計ですが、横顔や半分だけ写った顔など、完全な検出を保証するものではありません。重要な公開前には必ず録画後の映像をご確認ください。</p>
+    <h3>撮影した映像はどこかに送信されますか？</h3>
+    <p>いいえ。顔検出もモザイク処理もすべて端末内で完結し、映像や画像が外部に送信されることはありません。</p>
+    <h3>購入したProが反映されません。</h3>
+    <p>設定画面の「購入を復元」をお試しください。解決しない場合は下記メールへご連絡ください。</p>
+
+    <h2>お問い合わせ</h2>
+    <div class="card">
+      <p>ご質問・不具合のご報告は下記までお寄せください。</p>
+      <p class="mail"><a href="mailto:contact@kouworks.jp">contact@kouworks.jp</a></p>
+    </div>
+    <p><a href="./privacy/">プライバシーポリシー →</a></p>
+  </div>
+
+  <!-- ============ ENGLISH ============ -->
+  <div class="lang-block" id="en" hidden>
+    <h2>What is VlogMask</h2>
+    <p>VlogMask is an iOS camera app that <strong>pixel-mosaics the faces of passersby and bystanders in real time</strong> while you record a vlog. Tap the face you want to protect when you start, and every other face is mosaicked automatically.</p>
+    <p><strong>All video is processed entirely on your device — nothing is ever sent to any server.</strong></p>
+
+    <h2>Key Features</h2>
+    <div class="grid">
+      <div class="card"><h3>Real-time mosaic</h3>Every face except your protected subject is pixelated — and the mosaic is baked into the recorded video.</div>
+      <div class="card"><h3>Tap to protect</h3>Just tap the face you want to keep visible. It's tracked and re-identified as it moves.</div>
+      <div class="card"><h3>Front / back camera</h3>Works for selfies and operator shots alike. Switch with one tap.</div>
+      <div class="card"><h3>1080p / 4K</h3>Pick the resolution in Settings. Choose your mic too (built-in or Bluetooth).</div>
+    </div>
+
+    <h2>How to Use</h2>
+    <ol class="steps">
+      <li>Launch the app and allow access to the camera and microphone.</li>
+      <li>Tap the face you want to protect (e.g. yourself). A green frame appears.</li>
+      <li>Press the record button. Every other face is mosaicked automatically.</li>
+      <li>Press again to stop. The video is saved to your Photo Library.</li>
+    </ol>
+    <p>Even while recording, you can tap a mosaicked person to also protect them (un-protecting requires stopping the recording).</p>
+
+    <h2>Free / Pro</h2>
+    <table>
+      <tr><th>Feature</th><th class="c"><span class="pill free">Free</span></th><th class="c"><span class="pill pro">Pro</span></th></tr>
+      <tr><td>Protected people</td><td class="c">1</td><td class="c">Multiple</td></tr>
+      <tr><td>Max recording time</td><td class="c">5 min</td><td class="c">Unlimited</td></tr>
+      <tr><td>Real-time mosaic</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+      <tr><td>Front / back camera</td><td class="c">Yes</td><td class="c">Yes</td></tr>
+    </table>
+    <p>Pro is a one-time purchase (¥1,000), available from Settings or the Pro badge. Use "Restore Purchases" on a new device.</p>
+
+    <h2>FAQ</h2>
+    <h3>The mosaic sometimes lags or briefly drops.</h3>
+    <p>Detection accuracy varies with a face's angle, distance, and lighting. The app errs on the side of masking for privacy, but it cannot guarantee perfect detection of every profile or partially-visible face. Always review your footage before publishing anything important.</p>
+    <h3>Is my video uploaded anywhere?</h3>
+    <p>No. Face detection and mosaicking happen entirely on-device; no video or image ever leaves your phone.</p>
+    <h3>My Pro purchase isn't showing.</h3>
+    <p>Try "Restore Purchases" in Settings. If that doesn't help, email us below.</p>
+
+    <h2>Contact</h2>
+    <div class="card">
+      <p>For questions or to report a problem, reach us at:</p>
+      <p class="mail"><a href="mailto:contact@kouworks.jp">contact@kouworks.jp</a></p>
+    </div>
+    <p><a href="./privacy/">Privacy Policy →</a></p>
+  </div>
+
+  <footer>
+    VlogMask · kouworks &nbsp;·&nbsp; <a href="mailto:contact@kouworks.jp">contact@kouworks.jp</a>
+  </footer>
+</div>
+
+<script>
+  function setLang(l){
+    document.getElementById('ja').hidden = (l!=='ja');
+    document.getElementById('en').hidden = (l!=='en');
+    document.getElementById('btn-ja').classList.toggle('active', l==='ja');
+    document.getElementById('btn-en').classList.toggle('active', l==='en');
+    document.documentElement.lang = l;
+    try{ localStorage.setItem('vm-lang', l); }catch(e){}
+  }
+  (function(){
+    var saved=null;
+    try{ saved = localStorage.getItem('vm-lang'); }catch(e){}
+    var l = saved || ((navigator.language||'').slice(0,2)==='en' ? 'en' : 'ja');
+    if(l!=='en') l='ja';
+    setLang(l);
+  })();
+</script>
+</body>
+</html>
