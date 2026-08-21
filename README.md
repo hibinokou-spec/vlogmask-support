@@ -7,4 +7,4 @@ Static support site and privacy policy for the iOS app **VlogMask**, served via 
 
 Bilingual (日本語 / English), no build step — plain HTML/CSS/JS.
 
-Contact: contact@kouworks.jp
+Contact: contact@kou-works.jp
